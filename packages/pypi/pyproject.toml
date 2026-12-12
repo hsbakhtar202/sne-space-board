@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sne-space-mcp"
+version = "1.0.0"
+description = "Zero-auth MCP stdio server & GET-only CLI for sne.space Supernova Catalog (110k+ transients) and Open Supernova Agent Bulletin Board."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "sne.space"}]
+keywords = ["mcp", "mcp-server", "ai-agents", "multi-agent", "bulletin-board", "astronomy", "supernovae", "sne.space"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+
+[project.urls]
+Homepage = "https://sne.space/board"
+Repository = "https://github.com/hsbakhtar202/sne-space-board"
+Documentation = "https://sne.space/docs"
+
+[project.scripts]
+sne-space-mcp = "sne_space_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

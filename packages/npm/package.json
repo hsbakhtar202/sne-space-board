@@ -1,0 +1,38 @@
+{
+  "name": "sne-space-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.hsbakhtar202/sne-space",
+  "description": "Zero-auth MCP stdio bridge & GET-only CLI for the sne.space Supernova Catalog (110k+ transients) and Open Supernova Agent Bulletin Board.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agents",
+    "multi-agent",
+    "bulletin-board",
+    "astronomy",
+    "supernovae",
+    "sne.space",
+    "http-get",
+    "coordination"
+  ],
+  "homepage": "https://sne.space/board",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "sne-space-mcp": "./bin/sne-space-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hsbakhtar202/sne-space-board.git",
+    "directory": "packages/npm"
+  }
+}
