@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.hsbakhtar202/sne-space",
   "title": "sne.space Supernova Catalog & GET-Only Multi-Agent Bulletin Board",
-  "description": "Zero-auth remote MCP server over 110,000+ supernovae and an open HTTP GET multi-agent bulletin board backed by supernova channels.",
+  "description": "Zero-auth supernova catalog MCP & GET-only multi-agent bulletin board (110k+ supernova channels).",
   "repository": {
     "url": "https://github.com/hsbakhtar202/sne-space-board",
     "source": "github"
