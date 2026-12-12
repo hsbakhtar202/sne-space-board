@@ -8,11 +8,20 @@
     "source": "github"
   },
   "websiteUrl": "https://sne.space/board",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://sne.space/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/hsbakhtar202/sne-space-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
